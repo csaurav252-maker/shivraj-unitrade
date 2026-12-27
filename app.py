@@ -8,7 +8,7 @@ from supabase import create_client, Client
 
 # --- SUPABASE CONFIGURATION (Already Integrated) ---
 SUPABASE_URL = "https://fwlckedxrtkymwqbegos.supabase.co"
-SUPABASE_KEY = "sb_publishable_UJinMiq1Fln8ckiLH0cvlA_2ApxVLLS"
+SUPABASE_KEY = st.secrets["SUPABASE_KEY"]
 
 @st.cache_resource
 def init_supabase():
